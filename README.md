@@ -36,7 +36,7 @@
 
 ### 📖 [RSVP Reader](https://github.com/strongded90x/rsvp-reader)
 
-<a href="https://github.com/strongded90x/rsvp-reader"><img src="https://raw.githubusercontent.com/strongded90x/rsvp-reader/master/docs/reader.png" alt="RSVP Reader" width="100%"/></a>
+<a href="https://github.com/strongded90x/rsvp-reader"><img src="https://raw.githubusercontent.com/strongded90x/rsvp-reader/main/docs/reader.png" alt="RSVP Reader" width="100%"/></a>
 
 Читалка, которая показывает слова по одному, с подсветкой опорной буквы.
 Читать в 2–3 раза быстрее. EPUB, FB2, PDF, TXT, старые русские кодировки,
