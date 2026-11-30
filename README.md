@@ -48,6 +48,16 @@
 
 ---
 
+### 🦀 [Клодик](https://github.com/strongded90x/klodik) · [⬇ скачать](https://github.com/strongded90x/klodik/releases/latest/download/Klodik.exe)
+
+<a href="https://github.com/strongded90x/klodik"><img src="https://raw.githubusercontent.com/strongded90x/klodik/main/docs/hero.png" alt="Клодик" width="100%"/></a>
+
+Пиксельный краб-питомец живёт поверх окон Windows: гуляет на ножках с коленками,
+стучит по ноутбуку в такт вашей печати, пьёт кофе, ловит баги, приносит записки
+и уходит в свой домик по кнопке Pause. Один exe на C#, без зависимостей.
+
+---
+
 <div align="center">
 <sub>Все проекты работают локально: ваши данные остаются у вас.</sub>
 </div>
