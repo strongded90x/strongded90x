@@ -48,7 +48,7 @@
 
 ---
 
-### 🦀 [Клодик](https://github.com/strongded90x/klodik) · [⬇ Windows](https://github.com/strongded90x/klodik/releases/latest/download/Klodik.exe) · [📱 Android](https://github.com/strongded90x/klodik-android)
+### 🦀 [Клодик](https://github.com/strongded90x/klodik) · [⬇ Windows](https://github.com/strongded90x/klodik/releases/latest/download/Klodik.exe) · [📱 Android](https://github.com/strongded90x/klodik-android) · [⌚ Mi Band 10](https://github.com/strongded90x/klodik-band)
 
 <a href="https://github.com/strongded90x/klodik"><img src="https://raw.githubusercontent.com/strongded90x/klodik/main/docs/hero.png" alt="Клодик" width="100%"/></a>
 
@@ -56,6 +56,7 @@
 стучит по ноутбуку в такт вашей печати, пьёт кофе, ловит баги, приносит записки
 и уходит в свой домик по кнопке Pause. Один exe на C#, без зависимостей.
 На телефоне гуляет поверх любых приложений: APK на 65 КБ, Java без Gradle.
+На браслете Mi Band 10 чувствует руку через акселерометр, учится и растёт: Vela JS, 55 КБ.
 
 ---
 
