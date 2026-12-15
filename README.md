@@ -9,6 +9,16 @@
 
 ---
 
+### 💣 [Сервер CS 1.6 в коробке](https://github.com/strongded90x/cs16-box) · [🌐 страница](https://strongded90x.github.io/cs16-box/) · [⬇ скачать](https://github.com/strongded90x/cs16-box/releases/latest/download/CS16-Server-Box.zip)
+
+<a href="https://strongded90x.github.io/cs16-box/"><img src="https://raw.githubusercontent.com/strongded90x/cs16-box/main/docs/img/hero.png" alt="Сервер CS 1.6 в коробке" width="100%"/></a>
+
+Свой сервер Counter-Strike 1.6 на обычном компьютере с Windows. Запускаете один файл, он сам
+скачивает игру из Steam и всё настраивает. Веб-админка, боты, ранги, меню в игре
+и вход для друзей по ссылке. ReHLDS, AMX Mod X, Python без зависимостей.
+
+---
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -47,6 +57,30 @@
 и уходит в свой домик по кнопке Pause. Один exe на C#, без зависимостей.
 На телефоне гуляет поверх любых приложений: APK на 65 КБ, Java без Gradle.
 На браслете Mi Band 10 чувствует руку через акселерометр, учится и растёт: Vela JS, 55 КБ.
+
+---
+
+<table>
+<tr>
+<td width="55%" valign="top">
+
+<a href="https://github.com/strongded90x/android-box"><img src="https://raw.githubusercontent.com/strongded90x/android-box/main/docs/screen.png" alt="AndroidBox" width="100%"/></a>
+
+</td>
+<td width="45%" valign="top">
+
+### 📦 [AndroidBox](https://github.com/strongded90x/android-box)
+
+Изолированный Android для Windows: поставить подозрительный APK, посмотреть,
+что он делает, и одной кнопкой всё стереть. Домашняя сеть, буфер обмена,
+камера и микрофон для него закрыты.
+
+Почти не грузит компьютер: около 1 % процессора в простое.
+Пульт на C#, без BlueStacks, рекламы и аккаунтов.
+
+</td>
+</tr>
+</table>
 
 ---
 
